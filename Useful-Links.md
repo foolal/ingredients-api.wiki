@@ -1,5 +1,3 @@
-# Test
-
 # Rulings Regarding Foods
 
 - https://islamqa.info/en/answers/231261/the-rule-that-says-that-in-principle-everything-is-permissible
